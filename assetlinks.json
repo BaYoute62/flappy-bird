@@ -1,0 +1,6 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.bayoute62.twa",
+        "sha256_cert_fingerprints": ["C2:73:E3:F4:46:70:A5:37:EC:C5:59:EF:02:41:D4:50:C7:8F:7D:07:0A:41:36:F0:38:5A:3B:24:25:13:BA:C4"]
