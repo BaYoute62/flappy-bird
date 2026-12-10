@@ -1,0 +1,19 @@
+{
+  "name": "Flappy Bird Deluxe",
+  "short_name": "Flappy Bird",
+  "description": "Jeu d'arcade type Flappy Bird avec skins, bonus et cycle jour/nuit.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#4ec0ca",
+  "theme_color": "#4ec0ca",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
